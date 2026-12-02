@@ -1,0 +1,356 @@
+/* BEGIN Vesa Sylqa. */
+:root {
+    --app-bg: #f5f5f4;
+    --app-accent: #27272a;
+    --app-accent-hover: #3f3f46;
+    --app-accent-soft: rgba(39, 39, 42, 0.08);
+}
+
+[data-bs-theme="dark"] {
+    --app-bg: #121212;
+    --app-accent: #e4e4e7;
+    --app-accent-hover: #ffffff;
+    --app-accent-soft: rgba(228, 228, 231, 0.12);
+}
+
+body {
+    background-color: var(--app-bg);
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.brand-icon {
+    color: #e3b341;
+}
+
+.btn-accent {
+    background-color: var(--app-accent);
+    border-color: var(--app-accent);
+    color: #ffffff;
+}
+
+.btn-accent:hover {
+    background-color: var(--app-accent-hover);
+    border-color: var(--app-accent-hover);
+    color: #ffffff;
+}
+
+.btn-outline-accent {
+    border-color: var(--app-accent);
+    color: var(--app-accent);
+}
+
+.btn-outline-accent:hover {
+    background-color: var(--app-accent);
+    color: #ffffff;
+}
+
+[data-bs-theme="dark"] .btn-accent,
+[data-bs-theme="dark"] .btn-outline-accent:hover {
+    color: #121212;
+}
+
+.page-link {
+    color: var(--bs-body-color);
+}
+
+.page-item.active .page-link {
+    background-color: var(--app-accent);
+    border-color: var(--app-accent);
+}
+
+.severity-mild {
+    background-color: #e3b341;
+    color: #1f1f1f;
+}
+
+.severity-moderate {
+    background-color: #e8743b;
+    color: #ffffff;
+}
+
+.severity-severe {
+    background-color: #e00000;
+    color: #ffffff;
+}
+
+.badge.severity-mild,
+.badge.severity-moderate,
+.badge.severity-severe {
+    font-weight: 700;
+    border-radius: 20px;
+    padding: 0.4em 0.75em;
+}
+
+.extra-info {
+    font-size: 0.85rem;
+    color: var(--bs-secondary-color);
+}
+
+.extra-info:empty {
+    display: none;
+}
+
+.theme-btn {
+    width: 34px;
+    height: 32px;
+    padding: 0;
+}
+
+.form-check-input:checked {
+    background-color: var(--app-accent);
+    border-color: var(--app-accent);
+}
+/* END Vesa Sylqa. */
+/* BEGIN Jetik Gjonbalaj. */
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.table thead th {
+    background-color: var(--bs-tertiary-bg);
+    color: var(--bs-secondary-color);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+#events-body tr {
+    cursor: pointer;
+}
+
+.card.stat-card {
+    background-color: var(--bs-body-bg);
+}
+
+.stat-card .card-body {
+    padding: 18px 20px;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+    color: var(--bs-secondary-color);
+    margin-bottom: 6px;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 2px;
+}
+
+.stat-note {
+    font-size: 0.85rem;
+    color: var(--bs-secondary-color);
+    margin-bottom: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#events-body td:first-child {
+    font-weight: 700;
+}
+
+#events-body tr.new-row td {
+    background-color: rgba(25, 135, 84, 0.12);
+}
+
+.badge-new {
+    background-color: #198754;
+    color: #ffffff;
+    margin-left: 4px;
+}
+/* END Jetik Gjonbalaj. */
+/* BEGIN Eris Visoka. */
+#filters .form-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+#message-box {
+    font-weight: 500;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+.legend-item {
+    cursor: pointer;
+    padding: 3px 12px;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 20px;
+    background-color: var(--bs-body-bg);
+    user-select: none;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.legend-item:hover {
+    border-color: var(--app-accent);
+    background-color: var(--app-accent-soft);
+}
+
+.legend-item.legend-active {
+    border-color: var(--app-accent);
+    background-color: var(--app-accent);
+    color: var(--app-bg);
+    font-weight: 700;
+}
+
+.legend-item.legend-faded {
+    opacity: 0.45;
+}
+
+.place-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1050;
+    max-height: 280px;
+    overflow-y: auto;
+    margin-top: 4px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+/* END Eris Visoka. */
+/* BEGIN Kleti Zekaj. */
+.card {
+    border: 1px solid #c9c9cf;
+    border-radius: 10px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-bs-theme="dark"] .card {
+    border-color: #3a3a40;
+}
+
+.card-header {
+    background-color: transparent;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--bs-border-color-translucent);
+}
+
+.section-toggle {
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 0;
+    border: none;
+}
+
+.featured-card {
+    border: 1px solid #c9c9cf;
+    border-top: 4px solid #6c757d;
+    transition: transform 0.2s;
+}
+
+.featured-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.details-magnitude {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.details-list dt {
+    font-weight: 600;
+}
+
+.details-list dt,
+.details-list dd {
+    margin-bottom: 10px;
+}
+
+.details-list dd {
+    word-break: break-word;
+}
+
+#details-collapse.show {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer a {
+    color: #ffc107;
+}
+
+.featured-card .card-title {
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+.featured-card .extra-info {
+    margin-bottom: 12px;
+}
+
+.featured-card .btn {
+    margin-top: 4px;
+}
+
+.featured-card .card-title .badge,
+.details-magnitude .badge {
+    font-size: 0.8rem;
+    vertical-align: middle;
+}
+
+.place-link::after {
+    content: " \2197";
+}
+
+.featured-card .card-text.mb-1 {
+    font-weight: 600;
+}
+
+#details-content h5 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+#events-body td {
+    font-size: 0.95rem;
+}
+
+main [id] {
+    scroll-margin-top: 70px;
+}
+
+.place-credit {
+    font-size: 0.78rem;
+    margin-top: 2px;
+    color: var(--bs-secondary-color);
+}
+/* END Kleti Zekaj. */
+/* BEGIN Viola Guri. */
+#map {
+    min-height: 500px;
+    width: 100%;
+    flex-grow: 1;
+}
+
+.loading-spinner {
+    color: var(--app-accent);
+}
+
+[data-bs-theme="dark"] .leaflet-tile {
+    filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9);
+}
+
+@media (max-width: 767px) {
+    #map {
+        min-height: 320px;
+    }
+}
+/* END Viola Guri. */
